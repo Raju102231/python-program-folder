@@ -1,0 +1,31 @@
+Filling the petrol in a bike
+Decompose
+#==============================================================================================
+before start the bike check petrol level is it ok or not for the travelling distance by you
+*if its less petrol level  look  for nearest bunk
+*then go to petrol bunk and if its line wait for your turn 
+*when your turn came decide how much petrol you want to fill in bike
+*say to the bunk employee how many amount or litres of petrol you required
+*then  fill the petrol in the bike and check and the meter 
+#=============================================================================================
+*spot pattern:
+* everytime we have to check the petrol it its less we need to fill it
+*everytime payment should be done for fill petrol through different payment method
+*check petrol after fill in the bunk
+*check air in tryes of bike whether its less fill at air fill station in the bunk
+#========================================================================================
+*abstract
+*here bunk employee information igroned
+*for fill petrol or disel different vechicles are coming to bunk it get be igroned
+*igrone the bunk manager
+*igrone bike colours
+#========================================================================================
+*Algorthim
+*start
+*check the petrol
+*if its less go the petrol bunk
+*select how much petrol you want or how much money of petrol you want
+*tell to bunk employee how much you want of petrol
+*fill in the bike and make the payment or sometimes before
+*check meter petrol 
+*leave
